@@ -33,31 +33,37 @@ The primary analytical dataset (`df2`) constructed in `S0` extracts the followin
 * `age`: Age in years
 * `edu`: Educational attainment (4 = high school, 5 = junior college, 6 = college, 7 = master’s degree, and 8 = doctoral degree)
 
+
 ### 2. Trait Psychological Scales (`Long Survey`)
-Longitudinal 5-point survey scales measured at pretest (**Wave 1 (T1)**: `_w100`) and posttest (**Wave 3 (T2)**: `_w300`):
+
+Longitudinal 5-point survey scales measured at baseline (**Wave 1**: `_w100`) and posttest (**Wave 3**: `_w300`):
+
 * **Attention Seeking:**
-  * `g12`: Desire for social media praise
-  * `g13`: Feedback-checking frequency
+  * `g12` (`g12_w100`, `g12_w300`): *"I really hope that the content I post on social media receives others’ praise."*
+  * `g13` (`g13_w100`, `g13_w300`): *"I check how many people have reacted (liked, shared, or commented) on my social media posts."* (1 = almost never, 5 = always)
+
 * **Fear of Missing Out (FoMO):**
-  * `g14`: Social checking anxiety
-  * `g15`: Exclusion apprehension
-  * `g16`: Unread message restlessness
-* **Well-Being & Comparisons:**
-  * `g11`: Life satisfaction
-  * `g17`: Downward social comparison
-  * `g18`: Upward social comparison
+  * `g14` (`g14_w100`, `g14_w300`): *"I feel anxious if I cannot frequently check my friends’ social media updates."*
+  * `g15` (`g15_w100`, `g15_w300`): *"I worry about missing out on things if I do not use social media."*
+  * `g16` (`g16_w100`, `g16_w300`): *"When I receive messages from friends through social media but cannot check them immediately, I feel restless or uneasy."*
 
 ### 3. Momentary ESM Behavioral Counts (`Short Survey`)
-Twice-daily 12-hour behavioral count metrics collected across all 42 prompts (**`_w201` to `_w242`**):
 
-#### Platform Usage & Compliance 
-* `k02m02_w201` – `k02m02_w242` *(42 prompts)*: Binary indicator of active Instagram use during each 12-hour ESM window (0 = No, 1 = Yes; summed as `Sum_IG` for platform checking frequency).
+Twice-daily 12-hour behavioral count metrics collected across all 42 prompts (**`_w201` to `_w242`**).
+> *Note: Unless otherwise specified, items are rated on a 5-point Likert scale ranging from 1 (Strongly disagree) to 5 (Strongly agree).*
 
-#### Post
-* `g21`: New Instagram Stories posted count (0–150)
+#### Platform Usage & Compliance
+* **Variables (`k02m02_w201` – `k02m02_w242`):** 42 repeated prompt-level binary indicators collected twice daily across the 21-day ESM period (11:00 AM and 11:00 PM).
+* **Item Specification:** Screens active platform use during the preceding 12-hour window (*"從上次填答問卷後(過去12小時內)，您是否有使用 Instagram？" / "Since the last survey [past 12 hours], did you use Instagram?"*).
+* **Coding & Aggregation:** Coded as `0 = No` (no active platform use) and `1 = Yes` (active use). Summed across prompts to construct `Sum_IG`, controlling for baseline platform checking frequency and ESM protocol compliance.
 
-* `g25`: Friends' Instagram Stories viewed count (0–3,000)
-* `g26`: Reactions/DMs sent to friends' Stories (0–3,000)
+#### Post (g21)
+* **Variables (`g21_w201` – `g21_w242`):** 42 repeated prompt-level count metrics measuring active content creation.
+* **Item Specification:** Recalls new content posted in the preceding 12 hours (*"從上次填答問卷後(過去12小時內)，您一共新發了幾則限時動態？" / "Since the last survey [past 12 hours], how many new Instagram Stories have you posted in total?"*).
+
+#### View (g25)
+* **Variables (`g25_w201` – `g25_w242`):** 42 repeated prompt-level count metrics measuring passive content consumption.
+* **Item Specification:** Recalls friends' Stories viewed in the preceding 12 hours (*"從上次填答問卷後(過去12小時內)，您大約看了多少朋友發的限時動態？[名人、網紅、品牌、商家帳號不算]" / "Since the last survey [past 12 hours], approximately how many Stories posted by your friends have you viewed? [Excluding celebrity, influencer, brand, or business accounts]"*).
 
 ---
 
