@@ -5,6 +5,21 @@ This repository contains the complete data analysis pipeline and code for replic
 The analysis workflow spans data preprocessing, protocol compliance auditing, longitudinal psychometric validation (CFA/Measurement Invariance), Negative Binomial regression modeling, UMAP–DBSCAN behavioral clustering, and hyperparameter sensitivity analyses.
 
 ---
+## 🔒 Data Availability & Access Notice
+
+The raw empirical data analyzed in this study originate from Academia Sinica, Taiwan. To respect institutional data protection protocols, IRB requirements, and participant confidentiality, **raw data files are not hosted directly within this repository**.
+
+### Data Access Summary
+* **Dataset Name:** 2024 Taiwan Communication Survey Experience Sampling Study (TCS2024 ESM)
+* **Host Institution:** Academia Sinica (Research Center for Humanities and Social Sciences, RCHSS), Taiwan
+* **Sample & Scope:** $N = 282$ valid participants across a 21-day experience sampling protocol (42 scheduled prompts; Aug–Sep 2024)
+* **IRB Approval:** AS-IRB-HS-21061 V.20
+* **Availability Policy:** Raw data are maintained by Academia Sinica and are not hosted directly on GitHub to ensure compliance with participant privacy and institutional data protocols.
+* **How to Request Data:**
+  * **Email Contact:** `crctaiwan@gmail.com`
+  * **Data Archive:** [Survey Research Data Archive (SRDA), Academia Sinica](https://srda.sinica.edu.tw/)
+  * **Project Website:** [Taiwan Communication Survey (TCS)](https://tesd.survey.sinica.edu.tw/en/database/tcs)
+---
 
 ## 📂 Repository Structure & Analysis Pipeline
 
@@ -33,17 +48,7 @@ The scripts should be run sequentially from `S0` to `S5`:
 
 ---
 
-## 🔒 Data Availability & Access Notice
 
-The raw empirical data analyzed in this project stem from the **2024 Taiwan Communication Survey (TCS) Experience Sampling Study** (TCS2024 ESM), conducted by Academia Sinica, Taiwan (IRB Protocol No. **AS-IRB-HS-21061 V.20**).
-
-To respect institutional data protection protocols and participant confidentiality, **raw data files are not hosted directly within this repository**.
-
-Researchers seeking access to the raw dataset to execute these scripts can obtain them through official institutional channels:
-* **Host Institution:** Academia Sinica (RCHSS), Taiwan
-* **Data Archive Portal:** [Survey Research Data Archive (SRDA), Academia Sinica](https://srda.sinica.edu.tw/)
-* **Project Website:** [Taiwan Communication Survey (TCS)](https://crctaiwan.dcat.nycu.edu.tw/)
-* **Contact Email:** `crctaiwan@gmail.com`
 
 ---
 
