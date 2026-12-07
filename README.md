@@ -1,4 +1,4 @@
-# Computational-Social-Science
+# Computational Social Science
 Projects about Computational Social Science (including psychology, marketing, management, etc)
 
 ## 📸 Project: Attention Seeking, FoMO, and Engagement Patterns on Instagram Stories: An Experience Sampling Study
