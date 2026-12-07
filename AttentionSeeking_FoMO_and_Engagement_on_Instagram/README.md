@@ -86,7 +86,7 @@ The scripts should be run sequentially from `S0` to `S5`:
 * **Environment**: R 4.4
 * **Data Quality & Compliance Audit:** Inspects raw variable distributions and computes multi-level ESM protocol compliance metrics (aggregated across person-level, wave, day, and twice-daily prompt time).
 
-![(ESM) Prompt Compliance by Person and Wave](AttentionSeeking_FoMO_and_Engagement_on_Instagram/Output/S1/S1_Completeness_Person_and_Wave-level.jpg)
+![S1 Completeness at Person and Wave Level](Output/S1/S1_Completeness_Person_and_Wave-level.jpg)
 
 ### [`S2_Measurement and Validation.ipynb`](https://github.com/DreamBird-Jane/Computational-Social-Science/blob/main/AttentionSeeking_FoMO_and_Engagement_on_Instagram/S2_Measurement%20and%20Validation.ipynb)
 * **Environment**: R 4.4
