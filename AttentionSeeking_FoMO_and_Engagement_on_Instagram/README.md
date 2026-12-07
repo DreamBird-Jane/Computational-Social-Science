@@ -25,7 +25,7 @@ The raw empirical data analyzed in this study originate from Academia Sinica, Ta
 
 The primary analytical dataset (`df2`) constructed in `S0` extracts the following four variable groups from raw survey and ESM files:
 
-### 1. Demographics & Baseline Metadata (`var_demographics`)
+### 1. Demographics & Baseline Metadata
 * `id`: Unique participant identifier (e.g., `esm24001`)
 * `no`: Serial number (1–294)
 * `sex`: Gender (1 = Male, 2 = Female)
@@ -34,9 +34,10 @@ The primary analytical dataset (`df2`) constructed in `S0` extracts the followin
 * `edu`: Educational attainment (4 = high school, 5 = junior college, 6 = college, 7 = master’s degree, and 8 = doctoral degree)
 
 
-### 2. Trait Psychological Scales (`Long Survey`)
+### 2. Trait Psychological Scales (from `Long Survey`)
 
-Longitudinal 5-point survey scales measured at baseline (**Wave 1**: `_w100`) and posttest (**Wave 3**: `_w300`):
+Longitudinal 5-point survey scales measured at baseline (**Wave 1**: `_w100`) and posttest (**Wave 3**: `_w300`).
+> *Note: Unless otherwise specified, items are rated on a 5-point Likert scale ranging from 1 (Strongly disagree) to 5 (Strongly agree).*
 
 * **Attention Seeking:**
   * `g12` (`g12_w100`, `g12_w300`): *"I really hope that the content I post on social media receives others’ praise."*
@@ -49,8 +50,7 @@ Longitudinal 5-point survey scales measured at baseline (**Wave 1**: `_w100`) an
 
 ### 3. Momentary ESM Behavioral Counts (`Short Survey`)
 
-Twice-daily 12-hour behavioral count metrics collected across all 42 prompts (**`_w201` to `_w242`**).
-> *Note: Unless otherwise specified, items are rated on a 5-point Likert scale ranging from 1 (Strongly disagree) to 5 (Strongly agree).*
+Twice-daily 12-hour behavioral count metrics collected across all 42 prompts (**`_w201` to `_w242`**):
 
 #### Platform Usage & Compliance
 * **Variables (`k02m02_w201` – `k02m02_w242`):** 42 repeated prompt-level binary indicators collected twice daily across the 21-day ESM period (11:00 AM and 11:00 PM).
@@ -60,6 +60,7 @@ Twice-daily 12-hour behavioral count metrics collected across all 42 prompts (**
 #### Post (g21)
 * **Variables (`g21_w201` – `g21_w242`):** 42 repeated prompt-level count metrics measuring active content creation.
 * **Item Specification:** Recalls new content posted in the preceding 12 hours (*"從上次填答問卷後(過去12小時內)，您一共新發了幾則限時動態？" / "Since the last survey [past 12 hours], how many new Instagram Stories have you posted in total?"*).
+*  *Note:* If `k02m02 = 0` (no active platform use), momentary posting (`g21`) and viewing (`g25`) counts were automatically set to `0`.
 
 #### View (g25)
 * **Variables (`g25_w201` – `g25_w242`):** 42 repeated prompt-level count metrics measuring passive content consumption.
