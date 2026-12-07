@@ -1,4 +1,4 @@
-# Replication Code: Attention Seeking, FoMO, and Engagement Patterns on Instagram Stories: An Experience Sampling Study
+# Project: Attention Seeking, FoMO, and Engagement Patterns on Instagram Stories: An Experience Sampling Study
 
 This repository contains the complete data analysis pipeline and code for replicating the findings reported in the paper: **"Attention Seeking, FoMO, and Engagement Patterns on Instagram Stories: An Experience Sampling Study"**
 
@@ -21,6 +21,48 @@ The raw empirical data analyzed in this study originate from Academia Sinica, Ta
   * **Project Website:** [Taiwan Communication Survey (TCS)](https://tesd.survey.sinica.edu.tw/en/database/tcs)
 
 ---
+## 📊 Variables for Current Project
+
+The primary analytical dataset (`df2`) constructed in `S0` extracts the following four variable groups from raw survey and ESM files:
+
+### 1. Demographics & Baseline Metadata (`var_demographics`)
+* `id`: Unique participant identifier (e.g., `esm24001`)
+* `no`: Serial number (1–294)
+* `sex`: Gender (1 = Male, 2 = Female)
+* `birthyear` & `birthmonth`: Birth year (Minguo calendar) and month
+* `age`: Age in years
+* `edu`: Educational attainment (4 = high school, 5 = junior college, 6 = college, 7 = master’s degree, and 8 = doctoral degree)
+
+### 2. Trait Psychological Scales (`Long Survey`)
+Longitudinal 5-point survey scales measured at pretest (**Wave 1 (T1)**: `_w100`) and posttest (**Wave 3 (T2)**: `_w300`):
+* **Attention Seeking:**
+  * `g12`: Desire for social media praise
+  * `g13`: Feedback-checking frequency
+* **Fear of Missing Out (FoMO):**
+  * `g14`: Social checking anxiety
+  * `g15`: Exclusion apprehension
+  * `g16`: Unread message restlessness
+* **Well-Being & Comparisons:**
+  * `g11`: Life satisfaction
+  * `g17`: Downward social comparison
+  * `g18`: Upward social comparison
+
+### 3. Momentary ESM Behavioral Counts (`Short Survey`)
+Twice-daily 12-hour behavioral count metrics collected across all 42 prompts (**`_w201` to `_w242`**):
+
+#### Platform Usage & Compliance 
+* `k02m02_w201` – `k02m02_w242` *(42 prompts)*: Binary indicator of active Instagram use during each 12-hour ESM window (0 = No, 1 = Yes; summed as `Sum_IG` for platform checking frequency).
+
+#### Post
+* `g21`: New Instagram Stories posted count (0–150)
+
+* `g25`: Friends' Instagram Stories viewed count (0–3,000)
+* `g26`: Reactions/DMs sent to friends' Stories (0–3,000)
+
+---
+
+# Replication Code
+
 ## 💻 Environment & Requirements
 
 * **Python:** 3.12
