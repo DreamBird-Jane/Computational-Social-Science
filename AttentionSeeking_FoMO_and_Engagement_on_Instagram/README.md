@@ -33,7 +33,6 @@ The primary analytical dataset (`df2`) constructed in `S0` extracts the followin
 * `age`: Age in years
 * `edu`: Educational attainment (4 = high school, 5 = junior college, 6 = college, 7 = master’s degree, and 8 = doctoral degree)
 
-
 ### 2. Trait Psychological Scales (`Long Survey`)
 
 Longitudinal 5-point survey scales measured at baseline (**Wave 1**: `_w100`) and posttest (**Wave 3**: `_w300`).
@@ -50,21 +49,21 @@ Longitudinal 5-point survey scales measured at baseline (**Wave 1**: `_w100`) an
 
 ### 3. Momentary ESM Behavioral Counts (`Short Survey`)
 
-Twice-daily 12-hour behavioral count metrics collected across all 42 prompts (**`_w201` to `_w242`**):
+Twice-daily 12-hour behavioral count metrics collected across all 42 scheduled prompts (**`_w201` to `_w242`**; 11:00 AM & 11:00 PM over 21 days).
 
-#### Platform Usage & Compliance
-* **Variables (`k02m02_w201` – `k02m02_w242`):** 42 repeated prompt-level binary indicators collected twice daily across the 21-day ESM period (11:00 AM and 11:00 PM).
-* **Item Specification:** Screens active platform use during the preceding 12-hour window (*"從上次填答問卷後(過去12小時內)，您是否有使用 Instagram？" / "Since the last survey [past 12 hours], did you use Instagram?"*).
-* **Coding & Aggregation:** Coded as `0 = No` (no active platform use) and `1 = Yes` (active use). Summed across prompts to construct `Sum_IG`, controlling for baseline platform checking frequency and ESM protocol compliance.
+> *Note: If `k02m02 = 0` (no active platform use in the preceding 12-hour window), momentary posting (`g21`) and viewing (`g25`) counts were automatically set to `0`.*
 
-#### Post (g21)
-* **Variables (`g21_w201` – `g21_w242`):** 42 repeated prompt-level count metrics measuring active content creation.
-* **Item Specification:** Recalls new content posted in the preceding 12 hours (*"從上次填答問卷後(過去12小時內)，您一共新發了幾則限時動態？" / "Since the last survey [past 12 hours], how many new Instagram Stories have you posted in total?"*).
-*  *Note:* If `k02m02 = 0` (no active platform use), momentary posting (`g21`) and viewing (`g25`) counts were automatically set to `0`.
+* **Platform Usage & Compliance (`k02m02`):**
+  * **Item:** Screens active platform use during the past 12 hours (*"從上次填答問卷後(過去12小時內)，您是否有使用 Instagram？"* / *"Since the last survey [past 12 hours], did you use Instagram?"*).
+  * **Coding & Aggregation:** `0 = No`, `1 = Yes`. Summed across prompts to construct `Sum_IG`, controlling for platform checking frequency and ESM protocol compliance.
 
-#### View (g25)
-* **Variables (`g25_w201` – `g25_w242`):** 42 repeated prompt-level count metrics measuring passive content consumption.
-* **Item Specification:** Recalls friends' Stories viewed in the preceding 12 hours (*"從上次填答問卷後(過去12小時內)，您大約看了多少朋友發的限時動態？[名人、網紅、品牌、商家帳號不算]" / "Since the last survey [past 12 hours], approximately how many Stories posted by your friends have you viewed? [Excluding celebrity, influencer, brand, or business accounts]"*).
+* **Post (`g21`):**
+  * **Item:** Recalls active content creation (*"從上次填答問卷後(過去12小時內)，您一共新發了幾則限時動態？"* / *"Since the last survey [past 12 hours], how many new Instagram Stories have you posted in total?"*).
+  * **Coding:** Integer dropdown count ranging from `0` to `150` posts.
+
+* **View (`g25`):**
+  * **Item:** Recalls passive content consumption (*"從上次填答問卷後(過去12小時內)，您大約看了多少朋友發的限時動態？[名人、網紅、品牌、商家帳號不算]"* / *"Since the last survey [past 12 hours], approximately how many Stories posted by your friends have you viewed? [Excluding celebrity, influencer, brand, or business accounts]"*).
+  * **Coding:** Integer dropdown count ranging from `0` to `3,000` distinct Stories viewed without double-counting.
 
 ---
 
