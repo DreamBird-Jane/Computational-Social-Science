@@ -53,9 +53,9 @@ Twice-daily 12-hour behavioral count metrics collected across all 42 scheduled p
 
 > *Note: If `k02m02 = 0` (no active platform use in the preceding 12-hour window), momentary posting (`g21`) and viewing (`g25`) counts were automatically set to `0`.*
 
-* **Platform Usage & Compliance (`k02m02`):**
-  * **Item:** Screens active platform use during the past 12 hours (*"從上次填答問卷後(過去12小時內)，您是否有使用 Instagram？"* / *"Since the last survey [past 12 hours], did you use Instagram?"*).
-  * **Coding & Aggregation:** `0 = No`, `1 = Yes`.
+* **Platform Usage & Compliance:**
+  * `k02m02` (`k02m02_w201`~`k02m02_w242`): Screens active platform use during the past 12 hours (*"從上次填答問卷後(過去12小時內)，您是否有使用 Instagram？"* / *"Since the last survey [past 12 hours], did you use Instagram?"*).
+  * **Coding & Compliance:** Any submitted prompt (`0 = No` [no active platform use] or `1 = Yes` [active platform use]) is classified as a valid, compliant response. Unsubmitted or missing prompts are classified as non-compliant (missing data).
 
 * **Post:**
   * `g21` (`g21_w201`~`g21_w242`): Recalls active content creation (*"從上次填答問卷後(過去12小時內)，您一共新發了幾則限時動態？"* / *"Since the last survey [past 12 hours], how many new Instagram Stories have you posted in total?"*).
