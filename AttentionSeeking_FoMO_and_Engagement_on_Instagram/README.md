@@ -105,6 +105,11 @@ The scripts should be run sequentially from `S0` to `S5`:
 * **Environment**: Python 3.12
 * **Behavioral Typology Clustering & Stability:** Executes manifold dimensionality reduction (UMAP) and density-based spatial clustering (DBSCAN) across temporal splits (Halves 1 & 2), evaluated via Subject-Level Block Bootstrap resampling.
 
+<p align="center">
+  <img src="Illustration/Figure 1 (left).png" alt="Three-Dimensional UMAP Embedding and DBSCAN Clusters. " width="48%" />
+  <img src="Illustration/Figure 1 (right).png" alt="" width="48%" />
+</p>
+
 ### [`S4.5_Pattern_Exploration_SensitivityTest.ipynb`](https://github.com/DreamBird-Jane/Computational-Social-Science/blob/main/AttentionSeeking_FoMO_and_Engagement_on_Instagram/S4.5_Pattern_Exploration_SensitivityTest.ipynb)
 * **Environment**: Python 3.12
 * **Hyperparameter Sensitivity Analysis:** Evaluates partition agreement (ARI), cluster separation (Silhouette Scores), and noise ratios across a grid of candidate UMAP (`n_neighbors`, `min_dist`) and DBSCAN (`epsilon`, `min_samples`) configurations.
