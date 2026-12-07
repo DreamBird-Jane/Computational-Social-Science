@@ -86,7 +86,7 @@ The scripts should be run sequentially from `S0` to `S5`:
 * **Environment**: R 4.4
 * **Data Quality & Compliance Audit:** Inspects raw variable distributions and computes multi-level ESM protocol compliance metrics (aggregated across person-level, wave, day, and twice-daily prompt time).
 
-![S1 Completeness at Person and Wave Level](Output/S1/S1_Completeness_Person_and_Wave-level.jpg)
+![Figure B1. Experience Sampling Method (ESM) Prompt Compliance by Person and Wave](Output/S1/S1_Completeness_Person_and_Wave-level.jpg)
 
 ### [`S2_Measurement and Validation.ipynb`](https://github.com/DreamBird-Jane/Computational-Social-Science/blob/main/AttentionSeeking_FoMO_and_Engagement_on_Instagram/S2_Measurement%20and%20Validation.ipynb)
 * **Environment**: R 4.4
@@ -95,6 +95,11 @@ The scripts should be run sequentially from `S0` to `S5`:
 ### [`S3_Modeling_NBRegression_v2.1_NewControlRef.ipynb`](https://github.com/DreamBird-Jane/Computational-Social-Science/blob/main/AttentionSeeking_FoMO_and_Engagement_on_Instagram/S3_Modeling_NBRegression_v2.1_NewControlRef.ipynb)
 * **Environment**: R 4.4
 * **Hypothesis Testing (Negative Binomial Regressions):** Estimates dynamic state and prospective Negative Binomial regression models (evaluating both NB1 and NB2 parameterizations) to test psychological predictor effects on posting and viewing counts.
+
+![Figure C1. Interaction effect of attention-seeking and FoMO on Instagram Story posting volume per completed prompt](Output/H1A_M12_ml_nb_interaction_effect_plot.png)
+![Figure C2. Instagram Story viewing rates across levels of attention seeking and FoMO. ](Output/H1b_M22_ml_nb_manin_effect_plot.png)
+![Figure C3. Instagram Story posting volume per completed prompt by prior posting volume, FoMO and atten-tion-seeking](Output/RQ2w_M12_nb_manin_effect_plot.png)
+![Figure C4. Interaction between T1 attention seeking and FoMO in predicting relative Period 2 Sto-ry viewing rates, controlling for Period 1 viewing rate. ](Output/RQ2w_M22_nb_interaction_effect_plot.png)
 
 ### [`S4_Pattern_Exploration_2halves_20261019.ipynb`](https://github.com/DreamBird-Jane/Computational-Social-Science/blob/main/AttentionSeeking_FoMO_and_Engagement_on_Instagram/S4_Pattern_Exploration_2halves_20261019.ipynb)
 * **Environment**: Python 3.12
