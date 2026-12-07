@@ -55,14 +55,13 @@ Twice-daily 12-hour behavioral count metrics collected across all 42 scheduled p
 
 * **Platform Usage & Compliance (`k02m02`):**
   * **Item:** Screens active platform use during the past 12 hours (*"從上次填答問卷後(過去12小時內)，您是否有使用 Instagram？"* / *"Since the last survey [past 12 hours], did you use Instagram?"*).
-  * **Coding & Aggregation:** `0 = No`, `1 = Yes`. Summed across prompts to construct `Sum_IG`, controlling for platform checking frequency and ESM protocol compliance.
+  * **Coding & Aggregation:** `0 = No`, `1 = Yes`.
 
-* **Post (`g21`):**
-  * **Item:** Recalls active content creation (*"從上次填答問卷後(過去12小時內)，您一共新發了幾則限時動態？"* / *"Since the last survey [past 12 hours], how many new Instagram Stories have you posted in total?"*).
-  * **Coding:** Integer dropdown count ranging from `0` to `150` posts.
+* **Post:**
+  * `g21` (`g21_w201`~`g21_w242`): Recalls active content creation (*"從上次填答問卷後(過去12小時內)，您一共新發了幾則限時動態？"* / *"Since the last survey [past 12 hours], how many new Instagram Stories have you posted in total?"*).
 
-* **View (`g25`):**
-  * **Item:** Recalls passive content consumption (*"從上次填答問卷後(過去12小時內)，您大約看了多少朋友發的限時動態？[名人、網紅、品牌、商家帳號不算]"* / *"Since the last survey [past 12 hours], approximately how many Stories posted by your friends have you viewed? [Excluding celebrity, influencer, brand, or business accounts]"*).
+* **View:**
+  * `g25` (`25_w201`~`g25_w242`): Recalls passive content consumption (*"從上次填答問卷後(過去12小時內)，您大約看了多少朋友發的限時動態？[名人、網紅、品牌、商家帳號不算]"* / *"Since the last survey [past 12 hours], approximately how many Stories posted by your friends have you viewed? [Excluding celebrity, influencer, brand, or business accounts]"*).
   * **Coding:** Integer dropdown count ranging from `0` to `3,000` distinct Stories viewed without double-counting.
 
 ---
