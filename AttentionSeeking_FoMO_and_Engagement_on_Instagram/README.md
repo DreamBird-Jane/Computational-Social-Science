@@ -34,7 +34,7 @@ The primary analytical dataset (`df2`) constructed in `S0` extracts the followin
 * `edu`: Educational attainment (4 = high school, 5 = junior college, 6 = college, 7 = master’s degree, and 8 = doctoral degree)
 
 
-### 2. Trait Psychological Scales (from `Long Survey`)
+### 2. Trait Psychological Scales (`Long Survey`)
 
 Longitudinal 5-point survey scales measured at baseline (**Wave 1**: `_w100`) and posttest (**Wave 3**: `_w300`).
 > *Note: Unless otherwise specified, items are rated on a 5-point Likert scale ranging from 1 (Strongly disagree) to 5 (Strongly agree).*
