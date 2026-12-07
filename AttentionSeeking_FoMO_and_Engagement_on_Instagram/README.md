@@ -25,7 +25,7 @@ The raw empirical data analyzed in this study originate from Academia Sinica, Ta
 
 The scripts should be run sequentially from `S0` to `S5`:
 
-### `S0_Data_Preprocessing_update_20251028.ipynb`
+### [`S0_Data_Preprocessing_update_20251028.ipynb`](https://github.com/DreamBird-Jane/Computational-Social-Science/blob/main/AttentionSeeking_FoMO_and_Engagement_on_Instagram/S0_Data_Preprocessing_update_20251028.ipynb)
 * **Data Ingestion & Feature Engineering:** Imports raw survey and ESM datasets, screens invalid subjects, selects analytical variables, and constructs longitudinal feature indicators for downstream modeling.
 
 ### `S1_Data Inspection and Data Processing.ipynb`
