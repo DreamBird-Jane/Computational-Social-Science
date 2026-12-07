@@ -114,6 +114,8 @@ The scripts should be run sequentially from `S0` to `S5`:
 * **Environment**: Python 3.12
 * **Hyperparameter Sensitivity Analysis:** Evaluates partition agreement (ARI), cluster separation (Silhouette Scores), and noise ratios across a grid of candidate UMAP (`n_neighbors`, `min_dist`) and DBSCAN (`epsilon`, `min_samples`) configurations.
 
+![Cluster_comparisons](Output/S5/S5_barplot_EMM_Cluster_comparison.png)
+
 ### [`S5_Cluster_Comparisons_R_20261029_v1.ipynb`](https://github.com/DreamBird-Jane/Computational-Social-Science/blob/main/AttentionSeeking_FoMO_and_Engagement_on_Instagram/S5_Cluster_Comparisons_R_20261029_v1.ipynb)
 * **Environment**: R 4.4
 * **Cluster Characterization & Pairwise Tests:** Conducts comparative analyses across identified behavioral clusters on psychological motivators, usage behaviors, and demographic variables using post-hoc pairwise comparisons in R.
