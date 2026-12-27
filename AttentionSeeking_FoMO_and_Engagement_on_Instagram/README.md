@@ -105,7 +105,7 @@ The scripts should be run sequentially from `S0` to `S5`:
 * **Environment**: R 4.4
 * **Sensitivity Power Analysis for Negative Binomial Regressions:** 
   * Implements Monte Carlo simulation workflows for GLMMs (Models 1–3) where analytical power formulas are unavailable.
-  * Fits a binomial GLM with a probit link to empirical convergence rates to derive scale-invariant Minimum Detectable Effect Sizes ($b_{MDE}$ and $IRR_{MDE}$) at 80% power ($\alpha = .05$, two-tailed).
+  * Fits a binomial GLM with a probit link to estimate Minimum Detectable Effect Sizes ($b_{MDE}$ and $IRR_{MDE}$) at 80% power ($\alpha = .05$, two-tailed).
 
 ### [`S4_Pattern_Exploration_2halves_20261019.ipynb`](https://github.com/DreamBird-Jane/Computational-Social-Science/blob/main/AttentionSeeking_FoMO_and_Engagement_on_Instagram/S4_Pattern_Exploration_2halves_20261019.ipynb)
 * **Environment**: Python 3.12
