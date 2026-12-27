@@ -101,6 +101,12 @@ The scripts should be run sequentially from `S0` to `S5`:
 ![Figure C3. Instagram Story posting volume per completed prompt by prior posting volume, FoMO and atten-tion-seeking](Output/RQ2w_M12_nb_manin_effect_plot.png)
 ![Figure C4. Interaction between T1 attention seeking and FoMO in predicting relative Period 2 Sto-ry viewing rates, controlling for Period 1 viewing rate. ](Output/RQ2w_M22_nb_interaction_effect_plot.png)
 
+### [`S3.5_Modeling_NBRegression_SensitivityPowerTest.ipynb`](https://github.com/DreamBird-Jane/Computational-Social-Science/blob/main/AttentionSeeking_FoMO_and_Engagement_on_Instagram/S3.5_Modeling_NBRegression_SensitivityPowerTest.ipynb)
+* **Environment**: R 4.4
+* **Sensitivity Power Analysis for Negative Binomial Regressions:** 
+  * Implements Monte Carlo simulation workflows for GLMMs (Models 1–3) where analytical power formulas are unavailable.
+  * Fits a binomial GLM with a probit link to empirical convergence rates to derive scale-invariant Minimum Detectable Effect Sizes ($b_{MDE}$ and $IRR_{MDE}$) at 80% power ($\alpha = .05$, two-tailed).
+
 ### [`S4_Pattern_Exploration_2halves_20261019.ipynb`](https://github.com/DreamBird-Jane/Computational-Social-Science/blob/main/AttentionSeeking_FoMO_and_Engagement_on_Instagram/S4_Pattern_Exploration_2halves_20261019.ipynb)
 * **Environment**: Python 3.12
 * **Behavioral Typology Clustering & Stability:** Executes manifold dimensionality reduction (UMAP) and density-based spatial clustering (DBSCAN) across temporal splits (Period 1 & 2), evaluated via Subject-Level Block Bootstrap resampling.
