@@ -5,6 +5,14 @@ This repository contains the complete data analysis pipeline and code for replic
 The analysis workflow spans data preprocessing, protocol compliance auditing, longitudinal psychometric validation (CFA/Measurement Invariance), Negative Binomial regression modeling, UMAP–DBSCAN behavioral clustering, and hyperparameter sensitivity analyses.
 
 ---
+## Publication Information
+
+* **Paper Title**: *Attention Seeking, FoMO, and Engagement Patterns on Instagram Stories: An Experience Sampling Study*
+* **Status**: In Revise and Resubmit (R&R) 
+* **Supplementary Materials**: The complete supplementary documentation, including extended methodological details, measurement invariance diagnostics, clustering pipelines, and sensitivity power analyses, is uploaded in this repository ([`ESM_study_Appendix_Final.pdf`](./ESM_study_Appendix_Final.pdf).
+
+
+---
 ## 🔒 Data Availability & Access Notice
 
 The raw empirical data analyzed in this study originate from Academia Sinica, Taiwan. To respect institutional data protection protocols, IRB requirements, and participant confidentiality, **raw data files are not hosted directly within this repository**.
