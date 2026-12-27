@@ -9,7 +9,7 @@ The analysis workflow spans data preprocessing, protocol compliance auditing, lo
 
 * **Paper Title**: *Attention Seeking, FoMO, and Engagement Patterns on Instagram Stories: An Experience Sampling Study*
 * **Status**: In Revise and Resubmit (R&R) 
-* **Supplementary Materials**: The complete supplementary documentation, including extended methodological details, measurement invariance diagnostics, clustering pipelines, and sensitivity power analyses, is uploaded in this repository ([`ESM_study_Appendix_Final.pdf`](./ESM_study_Appendix_Final.pdf).
+* **Supplementary Materials**: The complete supplementary documentation, including extended methodological details, measurement invariance diagnostics, clustering pipelines, and sensitivity power analyses, is uploaded to this repository ([`ESM_study_Appendix_Final.pdf`](./ESM_study_Appendix_Final.pdf)).
 
 
 ---
